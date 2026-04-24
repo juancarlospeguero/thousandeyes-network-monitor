@@ -2,7 +2,7 @@
 # ThousandEyes Network Monitor
 
 ## Overview
-Real-time network topology visualization system built during my tenure at Cisco ThousandEyes (2018-2021). This system monitors network infrastructure and displays live topology changes for enterprise clients.
+Real-time network topology visualization system built during my tenure at Cisco ThousandEyes. This system monitors network infrastructure and displays live topology changes for enterprise clients.
 
 ## My Role
 Full-Stack Cloud Engineer responsible for:
